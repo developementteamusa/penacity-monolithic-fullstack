@@ -1,0 +1,2 @@
+export const metadata={title:'Terms of use'}
+export default function Page(){return <section className="wrap section max-w-3xl"><h1 className="heading mb-6">Terms of use</h1><p className="muted">Draft for review. This independent redesign is a concept, not an official published Penacity website. Service descriptions are informational and do not constitute an agreement or guarantee. Final terms require company approval before public deployment.</p></section>}

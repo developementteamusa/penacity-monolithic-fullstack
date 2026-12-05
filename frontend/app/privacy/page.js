@@ -1,0 +1,2 @@
+export const metadata={title:'Privacy notice'}
+export default function Page(){return <section className="wrap section max-w-3xl"><h1 className="heading mb-6">Privacy notice</h1><p className="muted">Draft for review. This redesign collects information you submit to process career applications, quote requests and contact inquiries. Do not submit sensitive personal information, credentials or classified data. The company must approve its retention, disclosure, security and privacy contact policies before public deployment.</p></section>}
